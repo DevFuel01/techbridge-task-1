@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="TechBridge Icon">
+  <rect width="64" height="64" rx="14" fill="#0D004D"/>
+  <path d="M22 14v12c0 2.5 2 4.5 4.5 4.5H36" fill="none" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M22 50V38c0-2.5 2-4.5 4.5-4.5H36" fill="none" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="40.5" cy="21.5" r="4.5" fill="none" stroke="#FFFFFF" stroke-width="3.4"/>
+  <circle cx="40.5" cy="42.5" r="4.5" fill="none" stroke="#FFFFFF" stroke-width="3.4"/>
+  <path d="M35.5 26.5L38 24M35.5 37.5L38 40" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
+  <line x1="14" y1="32" x2="43" y2="32" stroke="#39B80A" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="47.5" cy="32" r="5" fill="#0D004D" stroke="#4CE016" stroke-width="3.6"/>
+</svg>

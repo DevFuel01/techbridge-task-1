@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180" width="360" height="180" role="img" aria-label="Data Analytics program visual showing structured charts and trend lines">
+  <rect width="360" height="180" rx="16" fill="#F1F5FD"/>
+  <rect x="24" y="22" width="312" height="136" rx="12" fill="#FFFFFF" stroke="#DCE4F5" stroke-width="1.5"/>
+  <!-- Window top dots -->
+  <circle cx="44" cy="40" r="4" fill="#CBD5E1"/>
+  <circle cx="58" cy="40" r="4" fill="#CBD5E1"/>
+  <circle cx="72" cy="40" r="4" fill="#39B80A"/>
+  <line x1="24" y1="54" x2="336" y2="54" stroke="#EEF2FA" stroke-width="1.5"/>
+  <!-- Chart grid -->
+  <line x1="48" y1="84" x2="210" y2="84" stroke="#EEF2FA" stroke-width="1"/>
+  <line x1="48" y1="108" x2="210" y2="108" stroke="#EEF2FA" stroke-width="1"/>
+  <line x1="48" y1="132" x2="210" y2="132" stroke="#DCE4F5" stroke-width="1.5"/>
+  <!-- Analytical bars -->
+  <rect x="60" y="102" width="18" height="30" rx="4" fill="#C7D2FE"/>
+  <rect x="88" y="88" width="18" height="44" rx="4" fill="#818CF8"/>
+  <rect x="116" y="96" width="18" height="36" rx="4" fill="#0D004D"/>
+  <rect x="144" y="74" width="18" height="58" rx="4" fill="#39B80A"/>
+  <rect x="172" y="66" width="18" height="66" rx="4" fill="#0D004D"/>
+  <!-- Trend line -->
+  <path d="M69 98 L97 82 L125 90 L153 70 L181 62" fill="none" stroke="#39B80A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="153" cy="70" r="4" fill="#FFFFFF" stroke="#39B80A" stroke-width="2.5"/>
+  <circle cx="181" cy="62" r="4" fill="#39B80A"/>
+  <!-- Structured table panel -->
+  <rect x="228" y="68" width="90" height="68" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <rect x="238" y="79" width="44" height="7" rx="3.5" fill="#0D004D"/>
+  <rect x="238" y="94" width="68" height="6" rx="3" fill="#CBD5E1"/>
+  <rect x="238" y="106" width="54" height="6" rx="3" fill="#CBD5E1"/>
+  <rect x="238" y="118" width="62" height="6" rx="3" fill="#39B80A" fill-opacity="0.75"/>
+</svg>
